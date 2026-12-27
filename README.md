@@ -1,16 +1,16 @@
-# 👋 Hey, I'm MED — Mohammed Kodad
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Engineer;Software+Architecture+Enthusiast;AI+%26+Backend+Developer;UI%2FUX+Designer;Building+Scalable+Digital+Experiences" alt="Typing SVG" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=130&section=header" width="100%" alt=""/>
 
-<br/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=800&height=120&lines=You+may+be+expecting+someone+to+introduce+me...;But+I'm+not+like+all+the+other+guys.;So..+let+me+introduce+myself." alt="You may be expecting someone to introduce me... But I'm not like all the other guys. So.. let me introduce myself."/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/medkodad)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammed-kodad-02458a2bb)
-[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:medkodad0@gmail.com)
+# I'M MED 👋
 
-![Profile Views](https://komarev.com/ghpvc/?username=medkodad&style=flat-square&color=58A6FF&label=PROFILE+VIEWS)
+**Mohammed Kodad** · Full-Stack Developer · Software Architecture · AI · UI/UX
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/mohammed-kodad-02458a2bb)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:medkodad0@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/medkodad)
 
 </div>
 
@@ -18,222 +18,121 @@
 
 ## 🧑‍💻 About Me
 
-I'm **Mohammed Kodad (MED)**, a fifth-year Computer Engineering student at **EHEIM, Morocco**, passionate about software engineering, system architecture, artificial intelligence, and UI/UX design.
+I'm a fifth-year Computer Engineering student at **EHEIM, Oujda**. I turn complex ideas into scalable, user-centered software.
 
-I enjoy transforming complex ideas into elegant, scalable, and user-centered digital solutions.
+| | |
+|:--|:--|
+| ⚙️ **Full-Stack Engineering** | Modern web applications and RESTful APIs |
+| 🏗️ **Software Architecture** | Scalable systems and microservices |
+| 🤖 **Artificial Intelligence** | LLMs, embeddings and automation |
+| 🎨 **UI/UX Design** | Intuitive interfaces and meaningful experiences |
 
-My approach combines:
+> 🎯 Looking for a **4–6 month Final Year Internship (PFE), starting February 2027**.
 
-- ⚙️ **Full-Stack Engineering** — Building modern web applications and RESTful APIs.
-- 🏗️ **Software Architecture** — Designing scalable systems and microservices.
-- 🤖 **Artificial Intelligence** — Integrating LLMs, embeddings, and intelligent automation.
-- 🎨 **UI/UX Design** — Creating intuitive interfaces and meaningful user experiences.
+## 🛠️ Tech Stack
 
-Currently looking for a **4–6 month Final Year Internship (PFE) starting February 2027**.
+<div align="center">
 
----
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,cs,cpp,python,php,js,ts" alt="Java, C#, C++, Python, PHP, JavaScript, TypeScript"/>
 
-## 🛠️ Tech Stack & Tools
+**Frontend & Backend**<br/>
+<img src="https://skillicons.dev/icons?i=react,angular,vue,html,css,tailwind,spring,dotnet,fastapi,nodejs,laravel&perline=11" alt="React, Angular, Vue, HTML, CSS, Tailwind, Spring, .NET, FastAPI, Node.js, Laravel"/>
 
-### 💻 Programming Languages
+**Data, DevOps & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,postgres,redis,elasticsearch,docker,aws,git,figma,postman,idea,vscode,visualstudio&perline=12" alt="MySQL, PostgreSQL, Redis, Elasticsearch, Docker, AWS, Git, Figma, Postman, IntelliJ, VS Code, Visual Studio"/>
 
-![Java](https://skillicons.dev/icons?i=java,cs,cpp,python,php,js,ts)
+`Ollama` `Vector Embeddings` `Gemini API` `n8n` `UML` `MERISE` `Agile SCRUM`
 
-### 🌐 Frontend Development
-
-![Frontend](https://skillicons.dev/icons?i=react,angular,vue,html,css,tailwind)
-
-### ⚙️ Backend Development
-
-![Backend](https://skillicons.dev/icons?i=spring,dotnet,fastapi,nodejs,laravel)
-
-### 🗄️ Databases & Infrastructure
-
-![Infrastructure](https://skillicons.dev/icons?i=mysql,postgres,redis,elasticsearch,docker,aws,git,github)
-
-### 🤖 AI & Automation
-
-![AI](https://skillicons.dev/icons?i=python)
-
-`LLMs` · `Ollama` · `Vector Embeddings` · `Gemini API` · `FastAPI` · `n8n`
-
-### 🎨 Design & Engineering Tools
-
-![Tools](https://skillicons.dev/icons?i=figma,postman,idea,vscode,visualstudio)
-
-`UML` · `MERISE` · `REST APIs` · `Microservices` · `Agile SCRUM`
-
----
+</div>
 
 ## 🏗️ Software Architecture
 
-I am particularly interested in designing modular, maintainable, and scalable software systems.
-
-My architectural interests include:
-
-- Microservices Architecture
-- RESTful API Design
-- Layered Architecture
-- Backend System Design
-- Database Modeling
-- AI-powered Applications
-
-### System Design Overview
-
 ```mermaid
 flowchart TB
-    U([User])
-
-    subgraph Presentation["Presentation Layer"]
+    U([User]) --> UI
+    subgraph P["Presentation"]
         UI["React / Angular"]
-        UX["UI / UX Design"]
     end
-
-    subgraph Application["Application Layer"]
-        API["REST API Gateway"]
-        AUTH["Authentication"]
-        SERVICES["Business Services"]
+    subgraph A["Application"]
+        API["REST API"] --> AUTH["Authentication"] --> S["Business Services"]
     end
-
-    subgraph Intelligence["AI Layer"]
-        AI["LLM Integration"]
-        EMB["Vector Embeddings"]
+    subgraph I["Intelligence"]
+        LLM["LLM Integration"] --> EMB["Vector Embeddings"]
         AUTO["Automation / n8n"]
     end
-
-    subgraph Data["Data Layer"]
+    subgraph D["Data"]
         DB[("PostgreSQL / MySQL")]
         CACHE[("Redis")]
-        SEARCH[("Elasticsearch")]
+        ES[("Elasticsearch")]
     end
-
-    U --> UI
-    UX -.-> UI
     UI --> API
-    API --> AUTH
-    AUTH --> SERVICES
-    SERVICES --> AI
-    SERVICES --> DB
-    SERVICES --> CACHE
-    SERVICES --> SEARCH
-    AI --> EMB
-    AI --> AUTO
+    S --> LLM
+    S --> AUTO
+    S --> DB
+    S --> CACHE
+    S --> ES
 ```
 
-*Conceptual overview of the technologies and architectural concepts I work with.*
-
----
+<sub>Conceptual overview of the technologies and concepts I work with.</sub>
 
 ## 🚀 Featured Projects
 
-### 🛡️ SentinelAI — Intelligent Cybersecurity Platform
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**2026 – Present | Personal Project**
+### 🛡️ SentinelAI
+<sub>2026 – Present · Personal Project</sub>
 
-An AI-powered cybersecurity platform focused on network monitoring and anomaly detection.
+Cybersecurity platform for network monitoring and AI-based anomaly detection.
 
-- Network monitoring and intelligent anomaly detection.
-- LLM integration using Ollama and vector embeddings.
-- REST APIs using FastAPI.
-- Modern frontend with React and TypeScript.
+`FastAPI` `React` `TypeScript` `PostgreSQL` `Redis` `Elasticsearch` `Ollama`
 
-**Technologies:** Python · FastAPI · React · TypeScript · PostgreSQL · Redis · Elasticsearch · Ollama
+</td>
+<td width="50%" valign="top">
 
----
+### 🌐 NOVERA
+<sub>2025 – 2026 · Academic Project</sub>
 
-### 🌐 NOVERA — Internship & Academic Project Management
+Internship and academic project management, built with microservices.
 
-**2025 – 2026 | Full-Stack Microservices Project**
+`React` `Spring Boot` `Java 21` `ASP.NET Core 8` `SQL Server` `Tailwind CSS`
 
-A comprehensive platform designed to manage internships and academic projects.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-- Full-stack application development.
-- Microservices-oriented architecture.
-- UML modeling and MERISE database analysis.
-- Agile SCRUM collaboration.
+### 💊 Pharma
+<sub>2024 – 2025 · Academic Project</sub>
 
-**Technologies:** React · Spring Boot · Java 21 · ASP.NET Core 8 · SQL Server · Tailwind CSS
+Multi-language pharmacy management application.
 
----
+`PHP` `Java` `C++` `MySQL` `JavaScript` `Tailwind CSS`
 
-### 💊 Pharma — Pharmacy Management System
+</td>
+<td width="50%" valign="top">
 
-**2024 – 2025 | Academic Project**
+### 🏢 MAJAL Intranet
+<sub>March – April 2024 · Internship</sub>
 
-A multi-language pharmacy management application.
+Complete intranet system, from UML modeling and Figma mockups to code.
 
-- Pharmacy management functionalities.
-- Database design and modeling.
-- Responsive and user-friendly interface.
+`Laravel` `React` `JavaScript` `HTML` `CSS` `Figma`
 
-**Technologies:** PHP · Java · C++ · MySQL · JavaScript · Tailwind CSS
+</td>
+</tr>
+</table>
 
----
-
-### 🏢 MAJAL — Intranet Management System
-
-**March 2024 – April 2024 | Internship**
-
-- Development of a complete intranet system.
-- Backend and frontend integration.
-- UML and MERISE modeling.
-- UI/UX prototyping with Figma.
-
-**Technologies:** Laravel · React · JavaScript · HTML · CSS · Figma
-
----
-
-## 📊 GitHub Analytics
+## 🤝 Let's Build Something Great
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=medkodad&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+Open to collaborations on software architecture, AI applications, full-stack development and UI/UX.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=medkodad&layout=compact&theme=github_dark&hide_border=true" />
+📧 [medkodad0@gmail.com](mailto:medkodad0@gmail.com)
 
-<img width="90%" src="https://streak-stats.demolab.com?user=medkodad&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
----
-
-## 🎯 Currently Exploring
-
-- 🏗️ Advanced Software Architecture & Distributed Systems
-- ☕ Enterprise Java Development with Spring Boot
-- 🔷 Advanced .NET & ASP.NET Core
-- 🤖 AI Integration, LLMs & Intelligent Agents
-- 📱 Modern Application Development
-- 🎨 Human-Centered UI/UX Design
-
----
-
-## 🤝 Let's Connect & Build Something Great
-
-I'm always interested in collaborating on innovative projects, exploring new technologies, and connecting with developers and designers.
-
-Whether it's software architecture, AI-powered applications, full-stack development, or UI/UX design, let's create something meaningful.
-
-<div align="center">
-
-**📧 Email:** [medkodad0@gmail.com](mailto:medkodad0@gmail.com)
-
-**💼 LinkedIn:** [Mohammed Kodad](https://linkedin.com/in/mohammed-kodad-02458a2bb)
-
-**🐙 GitHub:** [@medkodad](https://github.com/medkodad)
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&pause=1000&color=A371F7&center=true&vCenter=true&width=500&lines=Think+Big.+Build+Smart.+Create+Impact." alt="Footer animation" />
-
-### ⭐ Thanks for visiting my profile!
-
-</div>
-
----
-
-<div align="center">
-
-*Designed with passion. Engineered with purpose.*
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:0D1117&height=110&section=footer" width="100%" alt=""/>
 
 </div>

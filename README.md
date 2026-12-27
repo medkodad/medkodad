@@ -33,7 +33,7 @@ But I'm not like all the other guys.
 
 So... let me introduce myself.
 
-# I'M MED KHALILI. 👋
+# I'M MED KODAD. 👋
 
 I'm a Computer Engineering student, Full-Stack Developer, and technology enthusiast who believes that great software is more than just code.
 

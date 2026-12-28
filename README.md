@@ -14,7 +14,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=58A6FF&background=0D1117&center=true&vCenter=true&width=720&height=48&lines=%24+whoami+%E2%86%92+Mohammed+Kodad+%7C+EHEIM+Oujda;%24+building+Full-Stack%2C+Microservices+%26+AI+Systems;%24+git+status+%E2%86%92+open+for+PFE+Internship+(Feb+2027)" alt="Terminal Coding Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=900&color=58A6FF&background=0D1117&center=true&vCenter=true&width=720&height=48&lines=%24+whoami+%E2%86%92+Mohammed+Kodad+%7C+EHEIM+Oujda;%24+building+Full-Stack%2C+Microservices+%26+AI+Systems" alt="Terminal Coding Animation" />
 
 </div>
 

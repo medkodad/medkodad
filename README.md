@@ -70,7 +70,7 @@ flowchart TB
 
 ## `04 / featured projects`
 
-### SentinelAI
+### [SentinelAI](https://github.com/medkodad/sentinel-ai)
 <sub>2026 – Present · Personal Project</sub>
 
 Cybersecurity platform for network monitoring and AI-based anomaly detection.
@@ -84,7 +84,7 @@ Internship and academic project management, built with microservices.
 
 `React` `Spring Boot` `Java 21` `ASP.NET Core 8` `SQL Server` `Tailwind CSS`
 
-### Pharma
+### [Pharma](https://github.com/medkodad/PROJET-JAVA-GESTION-DE-PHARMACY-)
 <sub>2024 – 2025 · Academic Project</sub>
 
 Multi-language pharmacy management application.
@@ -97,6 +97,22 @@ Multi-language pharmacy management application.
 Complete intranet system, from UML modeling and Figma mockups to code.
 
 `Laravel` `React` `JavaScript` `HTML` `CSS` `Figma`
+
+### [AI Skills](https://github.com/medkodad/AI-SKILLS-)
+<sub>Developer Tools · Open Source</sub>
+
+Reusable coding agent skills for FastAPI, Angular, ASP.NET Core, code review and Git, with automated validation.
+
+`Agent Skills` `Python` `GitHub Actions` `Markdown`
+
+### [Plant Disease Detection](https://github.com/medkodad/AI-RESEAUX-NEURAL-NETWORK-Plant-Disease-Detection-)
+<sub>Computer Vision</sub>
+
+Plant disease classification using custom CNN, ResNet50 and EfficientNetB2 on PlantVillage.
+
+`Python` `CNN` `ResNet50` `EfficientNetB2`
+
+[Browse all repositories →](https://github.com/medkodad?tab=repositories)
 
 ## `05 / contact`
 

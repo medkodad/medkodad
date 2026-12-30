@@ -1,6 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="Mohammed Kodad terminal profile">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-label="Mohammed Kodad terminal profile">
+<style>
+.cursor { animation: blink 1.4s step-end infinite; }
+.progress { transform-origin: 36px 0; animation: load 5s ease-in-out infinite; }
+@keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes load { 0% { transform: scaleX(0); } 65%, 100% { transform: scaleX(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .cursor, .progress { animation: none; }
+}
+</style>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#172846"/></linearGradient></defs>
-<rect x="1" y="1" width="998" height="298" rx="16" fill="url(#bg)" stroke="#344560" stroke-width="2"/>
+<rect x="1" y="1" width="998" height="328" rx="16" fill="url(#bg)" stroke="#344560" stroke-width="2"/>
 <path d="M1 46 H999" stroke="#344560"/>
 <g><circle cx="24" cy="24" r="6" fill="#ff615a"/><circle cx="44" cy="24" r="6" fill="#f6c344"/><circle cx="64" cy="24" r="6" fill="#37c985"/></g>
 <g font-family="Consolas, 'Courier New', monospace">
@@ -10,5 +19,8 @@
 <text x="36" y="178" font-size="19" fill="#79b8ff">Full-Stack Developer | Software Architecture | AI | UI/UX</text>
 <text x="36" y="222" font-size="18" fill="#6ee7b7">$ location</text>
 <text x="36" y="254" font-size="17" fill="#b8c7dc">EHEIM · Oujda, Morocco</text>
-<rect x="945" y="231" width="13" height="23" rx="2" fill="#6ee7b7"/>
+<rect class="cursor" x="945" y="231" width="13" height="23" rx="2" fill="#6ee7b7"/>
+<text x="36" y="295" font-size="13" fill="#9aabc3">PROFILE LOADED</text>
+<rect x="36" y="306" width="928" height="4" rx="2" fill="#344560"/>
+<rect class="progress" x="36" y="306" width="928" height="4" rx="2" fill="#6ee7b7"/>
 </g></svg>

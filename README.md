@@ -70,47 +70,20 @@ flowchart TB
 
 ## `04 / featured projects`
 
-### [SentinelAI](https://github.com/medkodad/sentinel-ai)
-<sub>2026 – Present · Personal Project</sub>
-
-Cybersecurity platform for network monitoring and AI-based anomaly detection.
-
-`FastAPI` `React` `TypeScript` `PostgreSQL` `Redis` `Elasticsearch` `Ollama`
-
-### NOVERA
-<sub>2025 – 2026 · Academic Project</sub>
-
-Internship and academic project management, built with microservices.
-
-`React` `Spring Boot` `Java 21` `ASP.NET Core 8` `SQL Server` `Tailwind CSS`
-
-### [Pharma](https://github.com/medkodad/PROJET-JAVA-GESTION-DE-PHARMACY-)
-<sub>2024 – 2025 · Academic Project</sub>
-
-Multi-language pharmacy management application.
-
-`PHP` `Java` `C++` `MySQL` `JavaScript` `Tailwind CSS`
-
-### MAJAL Intranet
-<sub>March – April 2024 · Internship</sub>
-
-Complete intranet system, from UML modeling and Figma mockups to code.
-
-`Laravel` `React` `JavaScript` `HTML` `CSS` `Figma`
-
-### [AI Skills](https://github.com/medkodad/AI-SKILLS-)
-<sub>Developer Tools · Open Source</sub>
-
-Reusable coding agent skills for FastAPI, Angular, ASP.NET Core, code review and Git, with automated validation.
-
-`Agent Skills` `Python` `GitHub Actions` `Markdown`
-
-### [Plant Disease Detection](https://github.com/medkodad/AI-RESEAUX-NEURAL-NETWORK-Plant-Disease-Detection-)
-<sub>Computer Vision</sub>
-
-Plant disease classification using custom CNN, ResNet50 and EfficientNetB2 on PlantVillage.
-
-`Python` `CNN` `ResNet50` `EfficientNetB2`
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/medkodad/sentinel-ai"><img src="assets/projects/sentinel.svg" width="100%" alt="SentinelAI"/></a><br/>Network monitoring and AI-based anomaly detection.</td>
+<td width="50%" valign="top"><img src="assets/projects/novera.svg" width="100%" alt="NOVERA"/><br/>Internship and academic project management.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/medkodad/PROJET-JAVA-GESTION-DE-PHARMACY-"><img src="assets/projects/pharma.svg" width="100%" alt="Pharma"/></a><br/>Multilingual pharmacy management application.</td>
+<td width="50%" valign="top"><img src="assets/projects/majal.svg" width="100%" alt="MAJAL Intranet"/><br/>Intranet delivery, from UML and mockups to code.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/medkodad/AI-SKILLS-"><img src="assets/projects/skills.svg" width="100%" alt="AI Skills"/></a><br/>Reusable coding agent skills with automated validation.</td>
+<td width="50%" valign="top"><a href="https://github.com/medkodad/AI-RESEAUX-NEURAL-NETWORK-Plant-Disease-Detection-"><img src="assets/projects/plant.svg" width="100%" alt="Plant Disease Detection"/></a><br/>Plant disease classification using PlantVillage.</td>
+</tr>
+</table>
 
 [Browse all repositories →](https://github.com/medkodad?tab=repositories)
 

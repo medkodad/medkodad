@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180" role="img" aria-label="AI Skills project">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#1b2941"/></linearGradient>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0 H0 V16" fill="none" stroke="#94a3b8" stroke-opacity=".12"/></pattern>
+</defs>
+<rect x="1" y="1" width="478" height="178" rx="14" fill="url(#bg)" stroke="#344560"/>
+<path d="M286 2 H465 Q479 2 479 16 V164 Q479 178 465 178 H286 Z" fill="url(#grid)"/>
+<rect x="20" y="19" width="7" height="7" rx="2" fill="#7dd3fc"/>
+<g font-family="Consolas, 'Courier New', monospace">
+<text x="35" y="27" fill="#7dd3fc" font-size="11" letter-spacing="1">DEVELOPER TOOLS</text>
+<text x="20" y="69" fill="#f0f6fc" font-size="27" font-weight="700">AI Skills</text>
+<text x="20" y="93" fill="#9aabc3" font-size="11">OPEN SOURCE</text>
+<path d="M20 112 H260" stroke="#344560"/>
+<text x="20" y="139" fill="#7dd3fc" font-size="12">Python · GitHub Actions</text>
+</g>
+<g fill="none" stroke="#7dd3fc" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"><rect x="304" y="43" width="112" height="90" rx="9"/><path d="M304 63 H416 M331 80 L318 94 L331 108 M387 80 L400 94 L387 108 M369 76 L350 113"/></g>
+</svg>

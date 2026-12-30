@@ -20,7 +20,6 @@ Artificial Intelligence → LLMs, embeddings and automation
 UI/UX Design            → Intuitive interfaces and meaningful experiences
 ```
 
-> **PFE internship:** Looking for a 4–6 month final-year internship starting February 2027.
 
 ## `02 / tech stack`
 
